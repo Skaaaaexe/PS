@@ -1,0 +1,142 @@
+body {
+    min-height: 100vh;
+    margin: 0;
+    background: radial-gradient(circle at bottom left, #1c2a4a, #0c061a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.form-container {
+    width: 460px;
+    padding: 36px;
+    border-radius: 22px;
+    background: linear-gradient(145deg, #2a1748, #1b2a4a);
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+    color: #fff;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 6px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 13px;
+    color: #cfcfe3;
+    margin-bottom: 28px;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.row {
+    display: flex;
+    gap: 12px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+    color: #fff;
+    padding: 8px 4px;
+    outline: none;
+}
+
+input::placeholder,
+textarea::placeholder {
+    color: rgba(255,255,255,0.5);
+}
+
+textarea {
+    resize: none;
+}
+
+.password-wrapper {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+
+.strength-meter {
+    height: 6px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 10px;
+    margin-top: 8px;
+    overflow: hidden;
+}
+
+.strength-bar {
+    height: 100%;
+    width: 0%;
+}
+
+.strength-text {
+    font-size: 12px;
+    margin-top: 6px;
+}
+
+
+
+.signup-btn {
+    width: 100%;
+    margin-top: 18px;
+    padding: 12px;
+    border: none;
+    border-radius: 25px;
+    background: linear-gradient(90deg, #ff4b7d, #ff2f92);
+    color: #fff;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.login-text {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 15px;
+}
+
+.login-text a {
+    color: #ff4b7d;
+    text-decoration: none;
+}
+
+.btn-register {
+    background: linear-gradient(135deg, #4dabf7, #6f42c1);
+    border: none;
+    color: #fff;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 6px;
+    width: 100%;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+
+.btn-register:hover {
+    background: linear-gradient(135deg, #6f42c1, #4dabf7);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+
+.btn-register:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}

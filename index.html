@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+
+    
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Registration Form</h2>
+    <p class="subtitle">Create your account below</p>
+
+    <form id="registerForm">
+
+        <div class="row input-group">
+            <input type="text" placeholder="First Name" required>
+            <input type="text" placeholder="Last Name" required>
+        </div>
+
+        <div class="input-group">
+            <input type="text" placeholder="Username" required>
+        </div>
+
+        <div class="input-group">
+            <input type="tel" placeholder="Phone Number" required>
+        </div>
+
+        <div class="input-group">
+            <input type="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="row input-group">
+            <select required>
+                <option value="" disabled selected>Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+            <input type="date" required>
+        </div>
+
+        <div class="input-group">
+            <select required>
+                <option value="" disabled selected>Country</option>
+                <option>Philippines</option>
+                <option>USA</option>
+                <option>Canada</option>
+            </select>
+        </div>
+
+        <div class="input-group">
+            <textarea rows="2" placeholder="Home Address" required></textarea>
+        </div>
+
+        
+        <div class="input-group">
+            <div class="password-wrapper">
+                <input type="password" id="password" placeholder="Password" required>
+                <span class="toggle-password" onclick="togglePassword('password')">👁</span>
+            </div>
+
+            <div class="strength-meter">
+                <div class="strength-bar" id="strengthBar"></div>
+            </div>
+            <div class="strength-text" id="strengthText"></div>
+        </div>
+
+        
+        <div class="input-group">
+            <div class="password-wrapper">
+                <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+                <span class="toggle-password" onclick="togglePassword('confirmPassword')">👁</span>
+            </div>
+        </div>
+
+
+
+        <button type="submit" class="btn-register">
+    Register
+</button>
+
+        <div class="login-text">
+            Already have an account? <a href="#">Login</a>
+        </div>
+
+    </form>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
